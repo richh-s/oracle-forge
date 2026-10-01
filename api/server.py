@@ -24,6 +24,8 @@ from agent.context_manager import ContextManager
 from agent.models import QueryRequest
 from agent.prompt_library import PromptLibrary
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 AGENT_MD    = "agent/AGENT.md"
